@@ -1,25 +1,25 @@
-name: Neural Galaxy
+name: Neural City
 on:
   schedule:
     - cron: '35 19 * * *'
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['galaxy.py', '.github/workflows/galaxy.yml']
+    paths: ['city.py', 'assets/city-source.jpg', '.github/workflows/city.yml']
 permissions:
   contents: write
-concurrency: profile-galaxy
+concurrency: profile-city
 jobs:
   draw:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
-      - run: python3 galaxy.py
+      - run: python3 city.py
         env:
           GH_TOKEN: ${{ github.token }}
       - run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/galaxy.svg
-          git diff --cached --quiet || (git commit -m 'Refresh public contribution galaxy' && git push)
+          git add assets/neural-city.svg
+          git diff --cached --quiet || (git commit -m 'Refresh public Neural City' && git push)
