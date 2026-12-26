@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="216" viewBox="0 0 1100 216">
+<defs><filter id="blur" x="-60%" y="-80%" width="220%" height="260%"><feGaussianBlur stdDeviation="7"/></filter><linearGradient id="beam"><stop stop-color="#655bff"/><stop offset="1" stop-color="#e49cff"/></linearGradient><linearGradient id="lit" x2=".2" y2="1"><stop stop-color="#713ac4"/><stop offset="1" stop-color="#201443"/></linearGradient></defs>
+<rect width="1100" height="216" fill="#090c17" rx="22"/><path d="M118 46H982" stroke="#41385e" stroke-width="4"/>
+<rect x="118" y="44" width="0" height="4" fill="url(#beam)"><animate attributeName="width" keyTimes="0;.13;.2;.33;.4;.53;.6;.73;.8;.95;1" values="0;0;216;216;432;432;648;648;864;864;0" dur="15s" repeatCount="indefinite"/></rect>
+<g font-family="DejaVu Sans,sans-serif" text-anchor="middle" font-weight="bold">
+<g transform="translate(118 46)">
+<path d="M0 8V32" stroke="#55477d" stroke-width="2"/><circle r="9" fill="#161328" stroke="#9584d5" stroke-width="3"/>
+<rect x="-96" y="32" width="192" height="111" rx="18" fill="#131627" stroke="#42365e" stroke-width="2"/>
+<g opacity="1"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.13;.165;.965;1" begin="-15s" dur="15s" repeatCount="indefinite"/>
+<rect x="-96" y="32" width="192" height="111" rx="18" fill="#9044ff" filter="url(#blur)"/><rect x="-96" y="32" width="192" height="111" rx="18" fill="url(#lit)" stroke="#d9b1ff" stroke-width="3"/>
+<path d="M0 8V32" stroke="#deaaff" stroke-width="3"/><circle r="17" fill="#a556ff" filter="url(#blur)"/><circle r="12" fill="#bc8cff" stroke="#f2deff" stroke-width="3"/></g>
+<text y="79" font-size="31" fill="#ede4ff">2023</text><text y="115" font-size="20" fill="#fff">Web design</text></g><g transform="translate(334 46)">
+<path d="M0 8V32" stroke="#55477d" stroke-width="2"/><circle r="9" fill="#161328" stroke="#9584d5" stroke-width="3"/>
+<rect x="-96" y="32" width="192" height="111" rx="18" fill="#131627" stroke="#42365e" stroke-width="2"/>
+<g opacity="0"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.13;.165;.965;1" begin="-12s" dur="15s" repeatCount="indefinite"/>
+<rect x="-96" y="32" width="192" height="111" rx="18" fill="#9044ff" filter="url(#blur)"/><rect x="-96" y="32" width="192" height="111" rx="18" fill="url(#lit)" stroke="#d9b1ff" stroke-width="3"/>
+<path d="M0 8V32" stroke="#deaaff" stroke-width="3"/><circle r="17" fill="#a556ff" filter="url(#blur)"/><circle r="12" fill="#bc8cff" stroke="#f2deff" stroke-width="3"/></g>
+<text y="79" font-size="31" fill="#ede4ff">2024</text><text y="115" font-size="20" fill="#fff">Generative AI</text></g><g transform="translate(550 46)">
+<path d="M0 8V32" stroke="#55477d" stroke-width="2"/><circle r="9" fill="#161328" stroke="#9584d5" stroke-width="3"/>
+<rect x="-96" y="32" width="192" height="111" rx="18" fill="#131627" stroke="#42365e" stroke-width="2"/>
+<g opacity="0"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.13;.165;.965;1" begin="-9s" dur="15s" repeatCount="indefinite"/>
+<rect x="-96" y="32" width="192" height="111" rx="18" fill="#9044ff" filter="url(#blur)"/><rect x="-96" y="32" width="192" height="111" rx="18" fill="url(#lit)" stroke="#d9b1ff" stroke-width="3"/>
+<path d="M0 8V32" stroke="#deaaff" stroke-width="3"/><circle r="17" fill="#a556ff" filter="url(#blur)"/><circle r="12" fill="#bc8cff" stroke="#f2deff" stroke-width="3"/></g>
+<text y="79" font-size="31" fill="#ede4ff">2025</text><text y="115" font-size="20" fill="#fff">MIS at NSBM</text></g><g transform="translate(766 46)">
+<path d="M0 8V32" stroke="#55477d" stroke-width="2"/><circle r="9" fill="#161328" stroke="#9584d5" stroke-width="3"/>
+<rect x="-96" y="32" width="192" height="111" rx="18" fill="#131627" stroke="#42365e" stroke-width="2"/>
+<g opacity="0"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.13;.165;.965;1" begin="-6s" dur="15s" repeatCount="indefinite"/>
+<rect x="-96" y="32" width="192" height="111" rx="18" fill="#9044ff" filter="url(#blur)"/><rect x="-96" y="32" width="192" height="111" rx="18" fill="url(#lit)" stroke="#d9b1ff" stroke-width="3"/>
+<path d="M0 8V32" stroke="#deaaff" stroke-width="3"/><circle r="17" fill="#a556ff" filter="url(#blur)"/><circle r="12" fill="#bc8cff" stroke="#f2deff" stroke-width="3"/></g>
+<text y="79" font-size="31" fill="#ede4ff">2026</text><text y="115" font-size="20" fill="#fff">Research lead</text></g><g transform="translate(982 46)">
+<path d="M0 8V32" stroke="#55477d" stroke-width="2"/><circle r="9" fill="#161328" stroke="#9584d5" stroke-width="3"/>
+<rect x="-96" y="32" width="192" height="111" rx="18" fill="#131627" stroke="#42365e" stroke-width="2"/>
+<g opacity="0"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.13;.165;.965;1" begin="-3s" dur="15s" repeatCount="indefinite"/>
+<rect x="-96" y="32" width="192" height="111" rx="18" fill="#9044ff" filter="url(#blur)"/><rect x="-96" y="32" width="192" height="111" rx="18" fill="url(#lit)" stroke="#d9b1ff" stroke-width="3"/>
+<path d="M0 8V32" stroke="#deaaff" stroke-width="3"/><circle r="17" fill="#a556ff" filter="url(#blur)"/><circle r="12" fill="#bc8cff" stroke="#f2deff" stroke-width="3"/></g>
+<text y="79" font-size="31" fill="#ede4ff">Next</text><text y="115" font-size="20" fill="#fff">Internship goal</text></g></g>
+<g transform="translate(118 46)"><animateTransform attributeName="transform" type="translate" values="118 46;118 46;334 46;334 46;550 46;550 46;766 46;766 46;982 46;982 46;118 46" keyTimes="0;.13;.2;.33;.4;.53;.6;.73;.8;.95;1" dur="15s" repeatCount="indefinite"/><circle r="11" fill="#d086ff" filter="url(#blur)"/><circle r="6" fill="white"/></g></svg>
