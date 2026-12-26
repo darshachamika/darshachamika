@@ -1,6 +1,8 @@
 ![Darsha Chamika Sudusinghe • Software Engineering and Applied AI](assets/colombo.svg)
 
-<p align="center"><a href="https://darshachamika.dev"><b>Portfolio</b></a>　 ·　 <a href="https://www.linkedin.com/in/darsha-chamika-sudusinghe-396826332/">LinkedIn</a>　 ·　 <a href="mailto:darshachamika99@gmail.com">Email</a>　 ·　 <a href="#journey">IEEE</a></p>
+<p align="center">
+<a href="https://darshachamika.dev"><img width="23%" src="assets/portfolio-link.svg" alt="Portfolio"/></a> <a href="https://www.linkedin.com/in/darsha-chamika-sudusinghe-396826332/"><img width="23%" src="assets/linkedin-link.svg" alt="LinkedIn"/></a> <a href="mailto:darshachamika99@gmail.com"><img width="23%" src="assets/email-link.svg" alt="Email"/></a> <a href="#ieee-leadership"><img width="23%" src="assets/ieee-link.svg" alt="IEEE"/></a>
+</p>
 
 I’m a **Management Information Systems undergraduate at NSBM Green University**, Sri Lanka. I build software that helps people make decisions, from comparing clothing sizes to planning stock orders. I’m looking for an internship in software engineering or applied AI.
 
@@ -39,10 +41,12 @@ I’m a **Management Information Systems undergraduate at NSBM Green University*
 
 ## Journey
 
-![2023 Web design · 2024 Generative AI · 2025 NSBM · 2026 IEEE leadership](assets/journey.svg)
+![2023 Web design · 2024 Generative AI · 2025 NSBM · 2026 IEEE leadership](assets/journey-glow.svg)
 
-<details>
-<summary id="ieee--leadership">IEEE leadership and skills in practice</summary>
+### IEEE leadership
+
+<details open>
+<summary>Roles and skills in practice</summary>
 
 - **Research Committee Lead** · I coordinate student research activities for the IEEE Computer Society Chapter at NSBM.
 - **TechnoVac 3.0 & Duothan 6.0** · I chaired the Web3 workshop and directed the hackathon programme.
