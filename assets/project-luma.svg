@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="196" viewBox="0 0 460 196">
+  <defs>
+    <linearGradient id="cardbg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#131629"/>
+      <stop offset="55%" stop-color="#0d111d"/>
+      <stop offset="100%" stop-color="#090c14"/>
+    </linearGradient>
+    <radialGradient id="aura1" cx="82%" cy="12%" r="65%">
+      <stop offset="0%" stop-color="#e879f9" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#7c3aed" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#090c14" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="toprim1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#e879f9" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.1"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="456" height="192" rx="18" fill="url(#cardbg1)" stroke="#4a386b" stroke-width="1.4"/>
+  <rect x="2" y="2" width="456" height="192" rx="18" fill="url(#aura1)"/>
+  <path d="M24 3H436" stroke="url(#toprim1)" stroke-width="2" stroke-linecap="round"/>
+  <rect x="2" y="2" width="456" height="192" rx="18" fill="none" stroke="#e879f9" stroke-width="1.6" stroke-opacity="0.7" stroke-dasharray="60 1240">
+    <animate attributeName="stroke-dashoffset" from="0" to="-1300" dur="9s" begin="-2.2s" repeatCount="indefinite"/>
+  </rect>
+  <text x="24" y="30" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2" fill="#e879f9">COMPUTER VISION · LIVE</text>
+  <text x="24" y="56" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="24" font-weight="800" fill="#f8fafc">LUMA</text>
+  <rect x="24" y="68" width="64" height="24" rx="12" fill="#171b2e" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1"/><circle cx="35" cy="80" r="3" fill="#38bdf8"/><text x="44" y="84" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="600" fill="#e6edf3">React</text><rect x="96" y="68" width="64" height="24" rx="12" fill="#171b2e" stroke="#f0abfc" stroke-opacity="0.45" stroke-width="1"/><circle cx="107" cy="80" r="3" fill="#f0abfc"/><text x="116" y="84" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="600" fill="#e6edf3">FASHN</text><rect x="168" y="68" width="64" height="24" rx="12" fill="#171b2e" stroke="#60a5fa" stroke-opacity="0.45" stroke-width="1"/><circle cx="179" cy="80" r="3" fill="#60a5fa"/><text x="188" y="84" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="600" fill="#e6edf3">Azure</text>
+  <text x="24" y="122" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="13.5" fill="#c3cbe0">AI virtual outfit try-on on your photo</text>
+  <text x="24" y="141" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="13.5" fill="#c3cbe0">with measurement-based size comparison.</text>
+  <rect x="24" y="156" width="102" height="24" rx="12" fill="#7c3aed" fill-opacity="0.22" stroke="#e879f9" stroke-opacity="0.65" stroke-width="1"/>
+  <text x="75" y="172" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="11.5" font-weight="700" fill="#f8fafc">Open Live App ↗</text>
+  
+              <rect x="318" y="22" width="118" height="86" rx="14" fill="#160f29" stroke="#e879f9" stroke-opacity="0.45" stroke-width="1.2"/>
+              <ellipse cx="377" cy="95" rx="34" ry="7" fill="none" stroke="#c084fc" stroke-width="1.4" stroke-opacity="0.7"/>
+              <path d="M362 42L377 35L392 42L400 56L392 60L389 52V88H365V52L362 60L354 56Z" fill="#2e1854" stroke="#f0abfc" stroke-width="1.8" stroke-linejoin="round"/>
+              <line x1="340" y1="62" x2="414" y2="62" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="4 3">
+                <animate attributeName="y1" values="36;86;36" dur="3.4s" repeatCount="indefinite"/>
+                <animate attributeName="y2" values="36;86;36" dur="3.4s" repeatCount="indefinite"/>
+              </line>
+              <circle cx="348" cy="40" r="2.2" fill="#f0abfc"/>
+              <circle cx="408" cy="44" r="2.2" fill="#38bdf8"/>
+              <circle cx="405" cy="82" r="2.2" fill="#c084fc"/>
+            
+</svg>

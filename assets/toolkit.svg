@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="912" height="206" viewBox="0 0 912 206">
+  <defs>
+    <linearGradient id="tilebg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#171b2e"/>
+      <stop offset="100%" stop-color="#0b0f1b"/>
+    </linearGradient><radialGradient id="tg0" cx="50%" cy="44%" r="55%"><stop offset="0%" stop-color="#3776AB" stop-opacity="0.42"/><stop offset="55%" stop-color="#3776AB" stop-opacity="0.12"/><stop offset="100%" stop-color="#0b0f1b" stop-opacity="0"/></radialGradient><radialGradient id="tg1" cx="50%" cy="44%" r="55%"><stop offset="0%" stop-color="#3178C6" stop-opacity="0.42"/><stop offset="55%" stop-color="#3178C6" stop-opacity="0.12"/><stop offset="100%" stop-color="#0b0f1b" stop-opacity="0"/></radialGradient><radialGradient id="tg2" cx="50%" cy="44%" r="55%"><stop offset="0%" stop-color="#F7DF1E" stop-opacity="0.42"/><stop offset="55%" stop-color="#F7DF1E" stop-opacity="0.12"/><stop offset="100%" stop-color="#0b0f1b" stop-opacity="0"/></radialGradient><radialGradient id="tg3" cx="50%" cy="44%" r="55%"><stop offset="0%" stop-color="#9B4F96" stop-opacity="0.42"/><stop offset="55%" stop-color="#9B4F96" stop-opacity="0.12"/><stop offset="100%" stop-color="#0b0f1b" stop-opacity="0"/></radialGradient><radialGradient id="tg4" cx="50%" cy="44%" r="55%"><stop offset="0%" stop-color="#F89820" stop-opacity="0.42"/><stop offset="55%" stop-color="#F89820" stop-opacity="0.12"/><stop offset="100%" stop-color="#0b0f1b" stop-opacity="0"/></radialGradient><radialGradient id="tg5" cx="50%" cy="44%" r="55%"><stop offset="0%" stop-color="#61DAFB" stop-opacity="0.42"/><stop offset="55%" stop-color="#61DAFB" stop-opacity="0.12"/><stop offset="100%" stop-color="#0b0f1b" stop-opacity="0"/></radialGradient><radialGradient id="tg6" cx="50%" cy="44%" r="55%"><stop offset="0%" stop-color="#E2E8F0" stop-opacity="0.42"/><stop offset="55%" stop-color="#E2E8F0" stop-opacity="0.12"/><stop offset="100%" stop-color="#0b0f1b" stop-opacity="0"/></radialGradient><radialGradient id="tg7" cx="50%" cy="44%" r="55%"><stop offset="0%" stop-color="#38BDF8" stop-opacity="0.42"/><stop offset="55%" stop-color="#38BDF8" stop-opacity="0.12"/><stop offset="100%" stop-color="#0b0f1b" stop-opacity="0"/></radialGradient><radialGradient id="tg8" cx="50%" cy="44%" r="55%"><stop offset="0%" stop-color="#42A5F5" stop-opacity="0.42"/><stop offset="55%" stop-color="#42A5F5" stop-opacity="0.12"/><stop offset="100%" stop-color="#0b0f1b" stop-opacity="0"/></radialGradient><radialGradient id="tg9" cx="50%" cy="44%" r="55%"><stop offset="0%" stop-color="#009688" stop-opacity="0.42"/><stop offset="55%" stop-color="#009688" stop-opacity="0.12"/><stop offset="100%" stop-color="#0b0f1b" stop-opacity="0"/></radialGradient><radialGradient id="tg10" cx="50%" cy="44%" r="55%"><stop offset="0%" stop-color="#68A063" stop-opacity="0.42"/><stop offset="55%" stop-color="#68A063" stop-opacity="0.12"/><stop offset="100%" stop-color="#0b0f1b" stop-opacity="0"/></radialGradient><radialGradient id="tg11" cx="50%" cy="44%" r="55%"><stop offset="0%" stop-color="#6DB33F" stop-opacity="0.42"/><stop offset="55%" stop-color="#6DB33F" stop-opacity="0.12"/><stop offset="100%" stop-color="#0b0f1b" stop-opacity="0"/></radialGradient><radialGradient id="tg12" cx="50%" cy="44%" r="55%"><stop offset="0%" stop-color="#336791" stop-opacity="0.42"/><stop offset="55%" stop-color="#336791" stop-opacity="0.12"/><stop offset="100%" stop-color="#0b0f1b" stop-opacity="0"/></radialGradient><radialGradient id="tg13" cx="50%" cy="44%" r="55%"><stop offset="0%" stop-color="#47A248" stop-opacity="0.42"/><stop offset="55%" stop-color="#47A248" stop-opacity="0.12"/><stop offset="100%" stop-color="#0b0f1b" stop-opacity="0"/></radialGradient><radialGradient id="tg14" cx="50%" cy="44%" r="55%"><stop offset="0%" stop-color="#FFA000" stop-opacity="0.42"/><stop offset="55%" stop-color="#FFA000" stop-opacity="0.12"/><stop offset="100%" stop-color="#0b0f1b" stop-opacity="0"/></radialGradient><radialGradient id="tg15" cx="50%" cy="44%" r="55%"><stop offset="0%" stop-color="#0089D6" stop-opacity="0.42"/><stop offset="55%" stop-color="#0089D6" stop-opacity="0.12"/><stop offset="100%" stop-color="#0b0f1b" stop-opacity="0"/></radialGradient><radialGradient id="tg16" cx="50%" cy="44%" r="55%"><stop offset="0%" stop-color="#2496ED" stop-opacity="0.42"/><stop offset="55%" stop-color="#2496ED" stop-opacity="0.12"/><stop offset="100%" stop-color="#0b0f1b" stop-opacity="0"/></radialGradient><radialGradient id="tg17" cx="50%" cy="44%" r="55%"><stop offset="0%" stop-color="#2088FF" stop-opacity="0.42"/><stop offset="55%" stop-color="#2088FF" stop-opacity="0.12"/><stop offset="100%" stop-color="#0b0f1b" stop-opacity="0"/></radialGradient><radialGradient id="tg18" cx="50%" cy="44%" r="55%"><stop offset="0%" stop-color="#FF3D00" stop-opacity="0.42"/><stop offset="55%" stop-color="#FF3D00" stop-opacity="0.12"/><stop offset="100%" stop-color="#0b0f1b" stop-opacity="0"/></radialGradient><radialGradient id="tg19" cx="50%" cy="44%" r="55%"><stop offset="0%" stop-color="#F8FAFC" stop-opacity="0.42"/><stop offset="55%" stop-color="#F8FAFC" stop-opacity="0.12"/><stop offset="100%" stop-color="#0b0f1b" stop-opacity="0"/></radialGradient>
+  </defs>
+  
+  <g transform="translate(6, 6)">
+    <rect width="80" height="90" rx="15" fill="url(#tilebg)" stroke="#3776AB" stroke-opacity="0.42" stroke-width="1.25"/>
+    <rect width="80" height="90" rx="15" fill="url(#tg0)"/>
+    <path d="M16 1.2H64" stroke="#3776AB" stroke-opacity="0.6" stroke-width="1.2" stroke-linecap="round"/>
+    <g transform="translate(16, 10)">
+          <path d="M23.8 8c-7.8 0-7.3 3.4-7.3 3.4v3.5h7.5v1.1H13.5S8.5 15.4 8.5 23.3s4.4 7.6 4.4 7.6h2.6v-3.7s-.1-4.4 4.3-4.4h7.4s4.2.1 4.2-4v-6.8S32 8 23.8 8zm-4.1 2.4a1.4 1.4 0 1 1 0 2.8 1.4 1.4 0 0 1 0-2.8z" fill="#3776AB"/>
+          <path d="M24.2 40c7.8 0 7.3-3.4 7.3-3.4v-3.5H24V32h10.5s5 .6 5-7.3-4.4-7.6-4.4-7.6h-2.6v3.7s.1 4.4-4.3 4.4h-7.4s-4.2-.1-4.2 4v6.8S16 40 24.2 40zm4.1-2.4a1.4 1.4 0 1 1 0-2.8 1.4 1.4 0 0 1 0 2.8z" fill="#FFD43B"/>
+        </g>
+    <text x="40" y="78" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#dbe3f3">Python</text>
+  </g>
+  <g transform="translate(96, 6)">
+    <rect width="80" height="90" rx="15" fill="url(#tilebg)" stroke="#3178C6" stroke-opacity="0.42" stroke-width="1.25"/>
+    <rect width="80" height="90" rx="15" fill="url(#tg1)"/>
+    <path d="M16 1.2H64" stroke="#3178C6" stroke-opacity="0.6" stroke-width="1.2" stroke-linecap="round"/>
+    <g transform="translate(16, 10)">
+          <rect x="9" y="9" width="30" height="30" rx="5" fill="#3178C6"/>
+          <text x="25" y="33" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-weight="800" font-size="16" fill="#ffffff">TS</text>
+        </g>
+    <text x="40" y="78" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#dbe3f3">TypeScript</text>
+  </g>
+  <g transform="translate(186, 6)">
+    <rect width="80" height="90" rx="15" fill="url(#tilebg)" stroke="#F7DF1E" stroke-opacity="0.42" stroke-width="1.25"/>
+    <rect width="80" height="90" rx="15" fill="url(#tg2)"/>
+    <path d="M16 1.2H64" stroke="#F7DF1E" stroke-opacity="0.6" stroke-width="1.2" stroke-linecap="round"/>
+    <g transform="translate(16, 10)">
+          <rect x="9" y="9" width="30" height="30" rx="5" fill="#F7DF1E"/>
+          <text x="26" y="33" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-weight="800" font-size="16" fill="#111827">JS</text>
+        </g>
+    <text x="40" y="78" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#dbe3f3">JavaScript</text>
+  </g>
+  <g transform="translate(276, 6)">
+    <rect width="80" height="90" rx="15" fill="url(#tilebg)" stroke="#9B4F96" stroke-opacity="0.42" stroke-width="1.25"/>
+    <rect width="80" height="90" rx="15" fill="url(#tg3)"/>
+    <path d="M16 1.2H64" stroke="#9B4F96" stroke-opacity="0.6" stroke-width="1.2" stroke-linecap="round"/>
+    <g transform="translate(16, 10)">
+          <polygon points="24,7 39,15.5 39,32.5 24,41 9,32.5 9,15.5" fill="#68217A"/>
+          <polygon points="24,7 39,15.5 24,24 9,15.5" fill="#9B4F96" fill-opacity="0.7"/>
+          <text x="24" y="29" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-weight="800" font-size="14" fill="#ffffff">C#</text>
+        </g>
+    <text x="40" y="78" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#dbe3f3">C#</text>
+  </g>
+  <g transform="translate(366, 6)">
+    <rect width="80" height="90" rx="15" fill="url(#tilebg)" stroke="#F89820" stroke-opacity="0.42" stroke-width="1.25"/>
+    <rect width="80" height="90" rx="15" fill="url(#tg4)"/>
+    <path d="M16 1.2H64" stroke="#F89820" stroke-opacity="0.6" stroke-width="1.2" stroke-linecap="round"/>
+    <g transform="translate(16, 10)">
+          <path d="M18 33c0 2 12 2 12 0M15 28h17c3 0 4-3 1-4h-2" fill="none" stroke="#5382A1" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M17 21h13v7a5 5 0 0 1-5 5h-3a5 5 0 0 1-5-5z" fill="#5382A1"/>
+          <path d="M22 18c-1.5-2 2-3.5 1-6M26 18c-1.5-2 2-3.5 1-6" fill="none" stroke="#F89820" stroke-width="2.1" stroke-linecap="round"/>
+        </g>
+    <text x="40" y="78" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#dbe3f3">Java</text>
+  </g>
+  <g transform="translate(456, 6)">
+    <rect width="80" height="90" rx="15" fill="url(#tilebg)" stroke="#61DAFB" stroke-opacity="0.42" stroke-width="1.25"/>
+    <rect width="80" height="90" rx="15" fill="url(#tg5)"/>
+    <path d="M16 1.2H64" stroke="#61DAFB" stroke-opacity="0.6" stroke-width="1.2" stroke-linecap="round"/>
+    <g transform="translate(16, 10)">
+          <circle cx="24" cy="24" r="3" fill="#61DAFB"/>
+          <ellipse cx="24" cy="24" rx="14" ry="5.6" fill="none" stroke="#61DAFB" stroke-width="1.9"/>
+          <ellipse cx="24" cy="24" rx="14" ry="5.6" transform="rotate(60 24 24)" fill="none" stroke="#61DAFB" stroke-width="1.9"/>
+          <ellipse cx="24" cy="24" rx="14" ry="5.6" transform="rotate(120 24 24)" fill="none" stroke="#61DAFB" stroke-width="1.9"/>
+        </g>
+    <text x="40" y="78" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#dbe3f3">React</text>
+  </g>
+  <g transform="translate(546, 6)">
+    <rect width="80" height="90" rx="15" fill="url(#tilebg)" stroke="#E2E8F0" stroke-opacity="0.42" stroke-width="1.25"/>
+    <rect width="80" height="90" rx="15" fill="url(#tg6)"/>
+    <path d="M16 1.2H64" stroke="#E2E8F0" stroke-opacity="0.6" stroke-width="1.2" stroke-linecap="round"/>
+    <g transform="translate(16, 10)">
+          <circle cx="24" cy="24" r="15" fill="#0b0d14" stroke="#ffffff" stroke-width="1.8"/>
+          <path d="M17.5 31V17.5L31.5 34.5" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="29.5" y1="17.5" x2="29.5" y2="27" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+        </g>
+    <text x="40" y="78" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#dbe3f3">Next.js</text>
+  </g>
+  <g transform="translate(636, 6)">
+    <rect width="80" height="90" rx="15" fill="url(#tilebg)" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="1.25"/>
+    <rect width="80" height="90" rx="15" fill="url(#tg7)"/>
+    <path d="M16 1.2H64" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1.2" stroke-linecap="round"/>
+    <g transform="translate(16, 10)">
+          <path d="M16.5 21.5c1.5-3.5 4.2-5 7.5-4.5 2.4.4 3.8 2 5 3.2 1.2 1.2 2.4 2.3 4.5 2.3 2 0 3.4-.9 4.5-2.7-1.5 3.5-4.2 5-7.5 4.5-2.4-.4-3.8-2-5-3.2-1.2-1.2-2.4-2.3-4.5-2.3-2 0-3.4.9-4.5 2.7z" fill="#38BDF8"/>
+          <path d="M10 28.5c1.5-3.5 4.2-5 7.5-4.5 2.4.4 3.8 2 5 3.2 1.2 1.2 2.4 2.3 4.5 2.3 2 0 3.4-.9 4.5-2.7-1.5 3.5-4.2 5-7.5 4.5-2.4-.4-3.8-2-5-3.2-1.2-1.2-2.4-2.3-4.5-2.3-2 0-3.4.9-4.5 2.7z" fill="#0EA5E9"/>
+        </g>
+    <text x="40" y="78" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#dbe3f3">Tailwind</text>
+  </g>
+  <g transform="translate(726, 6)">
+    <rect width="80" height="90" rx="15" fill="url(#tilebg)" stroke="#42A5F5" stroke-opacity="0.42" stroke-width="1.25"/>
+    <rect width="80" height="90" rx="15" fill="url(#tg8)"/>
+    <path d="M16 1.2H64" stroke="#42A5F5" stroke-opacity="0.6" stroke-width="1.2" stroke-linecap="round"/>
+    <g transform="translate(16, 10)">
+          <polygon points="25,9 12,22 16.5,26.5 34,9" fill="#54C5F8"/>
+          <polygon points="25,22 18.5,28.5 23,33 34,22" fill="#29B6F6"/>
+          <polygon points="18.5,28.5 25,35 34,35 23,24" fill="#01579B" fill-opacity="0.85"/>
+          <polygon points="23,33 27.5,37.5 34,37.5 25,28.5" fill="#0277BD"/>
+        </g>
+    <text x="40" y="78" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#dbe3f3">Flutter</text>
+  </g>
+  <g transform="translate(816, 6)">
+    <rect width="80" height="90" rx="15" fill="url(#tilebg)" stroke="#009688" stroke-opacity="0.42" stroke-width="1.25"/>
+    <rect width="80" height="90" rx="15" fill="url(#tg9)"/>
+    <path d="M16 1.2H64" stroke="#009688" stroke-opacity="0.6" stroke-width="1.2" stroke-linecap="round"/>
+    <g transform="translate(16, 10)">
+          <circle cx="24" cy="24" r="15" fill="#009688"/>
+          <polygon points="25,13 17,26 23.5,26 22,35 31,22 24.5,22" fill="#ffffff"/>
+        </g>
+    <text x="40" y="78" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#dbe3f3">FastAPI</text>
+  </g>
+  <g transform="translate(6, 108)">
+    <rect width="80" height="90" rx="15" fill="url(#tilebg)" stroke="#68A063" stroke-opacity="0.42" stroke-width="1.25"/>
+    <rect width="80" height="90" rx="15" fill="url(#tg10)"/>
+    <path d="M16 1.2H64" stroke="#68A063" stroke-opacity="0.6" stroke-width="1.2" stroke-linecap="round"/>
+    <g transform="translate(16, 10)">
+          <polygon points="24,8 38,16 38,32 24,40 10,32 10,16" fill="#339933"/>
+          <text x="24" y="28.5" text-anchor="middle" font-family="DejaVu Sans,sans-serif" font-weight="800" font-size="11" fill="#ffffff">JS</text>
+        </g>
+    <text x="40" y="78" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#dbe3f3">Node.js</text>
+  </g>
+  <g transform="translate(96, 108)">
+    <rect width="80" height="90" rx="15" fill="url(#tilebg)" stroke="#6DB33F" stroke-opacity="0.42" stroke-width="1.25"/>
+    <rect width="80" height="90" rx="15" fill="url(#tg11)"/>
+    <path d="M16 1.2H64" stroke="#6DB33F" stroke-opacity="0.6" stroke-width="1.2" stroke-linecap="round"/>
+    <g transform="translate(16, 10)">
+          <circle cx="24" cy="24" r="14.5" fill="#6DB33F"/>
+          <path d="M16 30c6 1 14-3 15-13-4 4-9 6-13 8" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="17" cy="29" r="2" fill="#ffffff"/>
+        </g>
+    <text x="40" y="78" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#dbe3f3">Spring</text>
+  </g>
+  <g transform="translate(186, 108)">
+    <rect width="80" height="90" rx="15" fill="url(#tilebg)" stroke="#336791" stroke-opacity="0.42" stroke-width="1.25"/>
+    <rect width="80" height="90" rx="15" fill="url(#tg12)"/>
+    <path d="M16 1.2H64" stroke="#336791" stroke-opacity="0.6" stroke-width="1.2" stroke-linecap="round"/>
+    <g transform="translate(16, 10)">
+          <ellipse cx="24" cy="23" rx="12" ry="11" fill="#336791"/>
+          <ellipse cx="16" cy="21" rx="4.5" ry="6.5" fill="#4f8bc9"/>
+          <ellipse cx="32" cy="21" rx="4.5" ry="6.5" fill="#4f8bc9"/>
+          <path d="M24 27v9c0 2 3 2 3 0" fill="none" stroke="#dbeafe" stroke-width="2.3" stroke-linecap="round"/>
+          <circle cx="21" cy="21" r="1.5" fill="#ffffff"/>
+          <circle cx="27" cy="21" r="1.5" fill="#ffffff"/>
+        </g>
+    <text x="40" y="78" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#dbe3f3">PostgreSQL</text>
+  </g>
+  <g transform="translate(276, 108)">
+    <rect width="80" height="90" rx="15" fill="url(#tilebg)" stroke="#47A248" stroke-opacity="0.42" stroke-width="1.25"/>
+    <rect width="80" height="90" rx="15" fill="url(#tg13)"/>
+    <path d="M16 1.2H64" stroke="#47A248" stroke-opacity="0.6" stroke-width="1.2" stroke-linecap="round"/>
+    <g transform="translate(16, 10)">
+          <path d="M24 9c5 7 7 13 7 19 0 5-3 8-7 10-4-2-7-5-7-10 0-6 2-12 7-19z" fill="#47A248"/>
+          <path d="M24 9c5 7 7 13 7 19 0 5-3 8-7 10V9z" fill="#58C459"/>
+          <line x1="24" y1="34" x2="24" y2="40" stroke="#A6A385" stroke-width="2" stroke-linecap="round"/>
+        </g>
+    <text x="40" y="78" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#dbe3f3">MongoDB</text>
+  </g>
+  <g transform="translate(366, 108)">
+    <rect width="80" height="90" rx="15" fill="url(#tilebg)" stroke="#FFA000" stroke-opacity="0.42" stroke-width="1.25"/>
+    <rect width="80" height="90" rx="15" fill="url(#tg14)"/>
+    <path d="M16 1.2H64" stroke="#FFA000" stroke-opacity="0.6" stroke-width="1.2" stroke-linecap="round"/>
+    <g transform="translate(16, 10)">
+          <polygon points="15,35 19,12 24,22" fill="#FFA000"/>
+          <polygon points="15,35 28,16 33,35 24,40" fill="#FFCA28"/>
+          <polygon points="15,35 24,22 33,35 24,40" fill="#F57C00" fill-opacity="0.7"/>
+        </g>
+    <text x="40" y="78" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#dbe3f3">Firebase</text>
+  </g>
+  <g transform="translate(456, 108)">
+    <rect width="80" height="90" rx="15" fill="url(#tilebg)" stroke="#0089D6" stroke-opacity="0.42" stroke-width="1.25"/>
+    <rect width="80" height="90" rx="15" fill="url(#tg15)"/>
+    <path d="M16 1.2H64" stroke="#0089D6" stroke-opacity="0.6" stroke-width="1.2" stroke-linecap="round"/>
+    <g transform="translate(16, 10)">
+          <polygon points="22,10 11,34 19,34 26,18" fill="#0078D4"/>
+          <polygon points="23,13 30,29 19,32 37,35 27,10" fill="#38BDF8"/>
+        </g>
+    <text x="40" y="78" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#dbe3f3">Azure</text>
+  </g>
+  <g transform="translate(546, 108)">
+    <rect width="80" height="90" rx="15" fill="url(#tilebg)" stroke="#2496ED" stroke-opacity="0.42" stroke-width="1.25"/>
+    <rect width="80" height="90" rx="15" fill="url(#tg16)"/>
+    <path d="M16 1.2H64" stroke="#2496ED" stroke-opacity="0.6" stroke-width="1.2" stroke-linecap="round"/>
+    <g transform="translate(16, 10)">
+          <rect x="16" y="18" width="4" height="3.5" fill="#2496ED"/>
+          <rect x="21" y="18" width="4" height="3.5" fill="#2496ED"/>
+          <rect x="26" y="18" width="4" height="3.5" fill="#2496ED"/>
+          <rect x="21" y="13.5" width="4" height="3.5" fill="#38BDF8"/>
+          <rect x="11" y="22.5" width="4" height="3.5" fill="#2496ED"/>
+          <rect x="16" y="22.5" width="4" height="3.5" fill="#2496ED"/>
+          <rect x="21" y="22.5" width="4" height="3.5" fill="#2496ED"/>
+          <rect x="26" y="22.5" width="4" height="3.5" fill="#2496ED"/>
+          <path d="M9 27.5h25c2.5 0 4.5-1.5 5-3.5-1.5-.8-3-.4-3.8.5 0 7-5.5 11.5-14 11.5-8 0-12.2-3.5-12.2-8.5z" fill="#0EA5E9"/>
+        </g>
+    <text x="40" y="78" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#dbe3f3">Docker</text>
+  </g>
+  <g transform="translate(636, 108)">
+    <rect width="80" height="90" rx="15" fill="url(#tilebg)" stroke="#2088FF" stroke-opacity="0.42" stroke-width="1.25"/>
+    <rect width="80" height="90" rx="15" fill="url(#tg17)"/>
+    <path d="M16 1.2H64" stroke="#2088FF" stroke-opacity="0.6" stroke-width="1.2" stroke-linecap="round"/>
+    <g transform="translate(16, 10)">
+          <circle cx="24" cy="24" r="14" fill="none" stroke="#2088FF" stroke-width="2.4"/>
+          <polygon points="21,17 31,24 21,31" fill="#60A5FA"/>
+        </g>
+    <text x="40" y="78" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#dbe3f3">Actions</text>
+  </g>
+  <g transform="translate(726, 108)">
+    <rect width="80" height="90" rx="15" fill="url(#tilebg)" stroke="#FF3D00" stroke-opacity="0.42" stroke-width="1.25"/>
+    <rect width="80" height="90" rx="15" fill="url(#tg18)"/>
+    <path d="M16 1.2H64" stroke="#FF3D00" stroke-opacity="0.6" stroke-width="1.2" stroke-linecap="round"/>
+    <g transform="translate(16, 10)">
+          <circle cx="24" cy="16" r="6" fill="none" stroke="#FF3D00" stroke-width="3.6" stroke-dasharray="28 10"/>
+          <circle cx="16.5" cy="29.5" r="6" fill="none" stroke="#00E676" stroke-width="3.6" stroke-dasharray="28 10"/>
+          <circle cx="31.5" cy="29.5" r="6" fill="none" stroke="#2979FF" stroke-width="3.6" stroke-dasharray="28 10"/>
+        </g>
+    <text x="40" y="78" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#dbe3f3">OpenCV</text>
+  </g>
+  <g transform="translate(816, 108)">
+    <rect width="80" height="90" rx="15" fill="url(#tilebg)" stroke="#F8FAFC" stroke-opacity="0.42" stroke-width="1.25"/>
+    <rect width="80" height="90" rx="15" fill="url(#tg19)"/>
+    <path d="M16 1.2H64" stroke="#F8FAFC" stroke-opacity="0.6" stroke-width="1.2" stroke-linecap="round"/>
+    <g transform="translate(16, 10)">
+          <polygon points="24,11 38,35 10,35" fill="#ffffff"/>
+        </g>
+    <text x="40" y="78" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'DejaVu Sans', sans-serif" font-size="11" font-weight="600" fill="#dbe3f3">Vercel</text>
+  </g>
+</svg>

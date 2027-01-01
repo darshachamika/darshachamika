@@ -23,6 +23,13 @@ streak=best=0
 for value in days:
     streak=streak+1 if value else 0
     best=max(best,streak)
+if days and days[-1]==0:
+    streak=0
+    for value in reversed(days[:-1]):
+        if value:
+            streak+=1
+        else:
+            break
 import base64
 from pathlib import Path
 repos=user['repositories']['nodes']
